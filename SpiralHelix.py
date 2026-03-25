@@ -15,4 +15,5 @@ for i in range(10):
     turtle_ins.circle(-10*i)
     turtle_ins.left(i)
 
-turtle.done()
+# turtle.done()
+turtle.mainloop()
